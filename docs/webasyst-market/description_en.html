@@ -1,0 +1,162 @@
+<div class="srnk">
+<style>
+.srnk{--srnk-accent:#7da747;--srnk-accent-strong:#466b25;--srnk-accent-soft:rgba(125,167,71,.10);--srnk-accent-line:rgba(125,167,71,.28);--srnk-on-accent:#1c2b0c}
+html[data-theme='dark'] .srnk{--srnk-accent:#a8d46e;--srnk-accent-strong:#c5e49c;--srnk-accent-soft:rgba(168,212,110,.10);--srnk-accent-line:rgba(168,212,110,.28);--srnk-on-accent:#1a260d;--srnk-warn:#f0c454;--srnk-warn-soft:rgba(240,196,84,.10);--srnk-warn-line:rgba(240,196,84,.32)}
+
+.srnk{--srnk-warn:#9a6a00;--srnk-warn-soft:rgba(214,158,0,.10);--srnk-warn-line:rgba(214,158,0,.35);--srnk-text:var(--text-color,#1f2430);--srnk-hint:var(--text-color-hint,#667085);--srnk-bg:var(--background-color-blank,#fff);--srnk-line:var(--border-color-soft,#e4e7ec);color:var(--srnk-text);line-height:1.6;container-type:inline-size}
+.srnk *,.srnk *::before,.srnk *::after{box-sizing:border-box}
+.srnk h3{margin:40px 0 14px;color:var(--srnk-text)}
+.srnk p{margin:0 0 14px}
+
+/* Hero */
+.srnk-hero{background:linear-gradient(160deg,var(--srnk-accent-soft) 0%,transparent 70%),var(--srnk-bg);border:1px solid var(--srnk-accent-line);border-radius:16px;padding:28px;margin-bottom:8px}
+.srnk-lead{font-size:1.2em;font-weight:600;line-height:1.45;margin:0 0 12px}
+.srnk-sub{color:var(--srnk-hint);margin:0 0 22px}
+.srnk-sub b{color:var(--srnk-text)}
+
+/* Плитки ключевых возможностей */
+.srnk-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.srnk-tile{display:flex;gap:12px;align-items:flex-start;background:var(--srnk-bg);border:1px solid var(--srnk-line);border-radius:12px;padding:14px;font-size:.95em;line-height:1.45}
+.srnk-tile b{color:var(--srnk-accent-strong)}
+
+/* Иконка в кружке */
+.srnk-ico{flex:0 0 36px;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--srnk-accent-soft);color:var(--srnk-accent);font-size:15px}
+
+/* Карточки 2×2 */
+.srnk-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.srnk-card{background:var(--srnk-bg);border:1px solid var(--srnk-line);border-radius:14px;padding:20px}
+.srnk-card h4{display:flex;align-items:center;gap:12px;margin:0 0 10px;font-size:1.05em}
+.srnk-card p{margin:0}
+
+/* Карточка-раздел с заголовком h3 */
+.srnk-feature{background:var(--srnk-bg);border:1px solid var(--srnk-line);border-radius:14px;padding:22px;margin-top:16px}
+.srnk-feature h3{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:1.15em}
+.srnk-feature p:last-child,.srnk-feature .srnk-note:last-child{margin-bottom:0}
+
+/* Скриншоты */
+.srnk .srnk-shot{display:block;margin:18px 0 26px}
+.srnk-shot img{display:block;width:100%;height:auto;border:1px solid var(--srnk-line);border-radius:12px}
+.srnk-shot .wi-caption{margin:8px 0 0;font-size:.9em;color:var(--srnk-hint);text-align:center}
+.srnk .srnk-shot.srnk-shot-narrow img{max-width:360px;margin:0 auto}
+
+/* Плашки: предупреждение и совет */
+.srnk-note{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--srnk-warn-line);background:var(--srnk-warn-soft);border-radius:12px;padding:14px 16px;margin:16px 0;font-size:.95em}
+.srnk-note i{color:var(--srnk-warn);margin-top:4px}
+.srnk-note p{margin:0}
+.srnk-tip{border-color:var(--srnk-accent-line);background:var(--srnk-accent-soft)}
+.srnk-tip i{color:var(--srnk-accent)}
+
+/* Пример кода */
+.srnk pre{margin:0 0 14px;padding:14px 16px;border:1px solid var(--srnk-line);border-radius:12px;background:var(--srnk-accent-soft);overflow-x:auto;font-size:.9em;line-height:1.5}
+
+/* Адаптив по ширине описания */
+@container (max-width:520px){.srnk-cards{grid-template-columns:1fr}.srnk-hero,.srnk-feature{padding:18px}.srnk-lead{font-size:1.1em}}
+</style>
+
+<div class="srnk-hero">
+    <p class="srnk-lead">See which products people actually look at, and show it to your customers.</p>
+    <p class="srnk-sub">The plugin counts views of every product page. You see the number in the product list and on the product page in the backend, and on the storefront if you want it there. <b>Counting starts as soon as the plugin is installed.</b></p>
+    <div class="srnk-tiles">
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-table"></i></span>
+            <div><b>“Views” column</b> in the product list</div>
+        </div>
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-store"></i></span>
+            <div><b>On the storefront:</b> an optional counter on the product page</div>
+        </div>
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-user-check"></i></span>
+            <div><b>Staff excluded:</b> views by your team are not counted</div>
+        </div>
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-pen"></i></span>
+            <div><b>Manual editing:</b> set any number on the product page in the backend</div>
+        </div>
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-paint-brush"></i></span>
+            <div><b>Fits your theme:</b> custom template, placed anywhere</div>
+        </div>
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-bolt"></i></span>
+            <div><b>No third-party services:</b> the data stays in your store</div>
+        </div>
+    </div>
+</div>
+
+<!-- Upload to the store, put the URL into src and uncomment: screenshots/backend-products-list_en.png
+<div class="wi-image-section srnk-shot">
+    <img class="wi-image" src="" width="928" height="480" alt="“Views” column in the product list">
+    <p class="wi-caption">Views in the product list</p>
+</div>
+-->
+
+<h3>Where you see the views</h3>
+<div class="srnk-cards">
+    <div class="srnk-card">
+        <h4><span class="srnk-ico"><i class="fas fa-table"></i></span>Product list</h4>
+        <p>Turn on the “Views” column in the table settings. It works in both table modes: products only and products with variants.</p>
+    </div>
+    <div class="srnk-card">
+        <h4><span class="srnk-ico"><i class="fas fa-box-open"></i></span>Product editor</h4>
+        <p>In the backend, the counter is right below the product’s prices and stock.</p>
+    </div>
+    <div class="srnk-card">
+        <h4><span class="srnk-ico"><i class="fas fa-store"></i></span>Product page</h4>
+        <p>Customers see the counter in the side column or in the product menu area. You choose the place in the settings.</p>
+    </div>
+    <div class="srnk-card">
+        <h4><span class="srnk-ico"><i class="fas fa-code"></i></span>Anywhere in the theme</h4>
+        <p>Add one line to a template, and the counter appears exactly where you need it.</p>
+    </div>
+</div>
+<div class="srnk-note">
+    <i class="fas fa-exclamation-triangle"></i>
+    <p>The product list column requires Shop-Script 12.8.0 or later. The list cannot be sorted by it.</p>
+</div>
+
+<!-- Upload to the store, put the URL into src and uncomment: screenshots/frontend-product_en.png
+<div class="wi-image-section srnk-shot">
+    <img class="wi-image" src="" width="1025" height="640" alt="View counter on a product page">
+    <p class="wi-caption">The counter on a product page in the Webasyst 2027 theme</p>
+</div>
+-->
+
+<div class="srnk-feature">
+    <h3><span class="srnk-ico"><i class="fas fa-user-check"></i></span>What counts as a view</h3>
+    <p>A view is counted once the product page has loaded in the visitor’s browser. Visitors with JavaScript or cookies turned off are not counted.</p>
+    <p>Reloading the same product page does not increase the counter. Neither do views by staff members who are signed in to the backend.</p>
+</div>
+
+<div class="srnk-feature">
+    <h3><span class="srnk-ico"><i class="fas fa-pen"></i></span>Editing the counter</h3>
+    <p>Re-created a product and want to keep its old number, or start again from zero? Click the counter on the product page in the backend and enter a new value. Editing is available in UI 2.0.</p>
+</div>
+
+<!-- Upload to the store, put the URL into src and uncomment: screenshots/backend-product_en.png
+<div class="wi-image-section srnk-shot">
+    <img class="wi-image" src="" width="1220" height="626" alt="Editing the view counter in the product editor">
+    <p class="wi-caption">Edit the counter right on the product page in the backend</p>
+</div>
+-->
+
+<div class="srnk-feature">
+    <h3><span class="srnk-ico"><i class="fas fa-paint-brush"></i></span>The counter in your theme</h3>
+    <p>To place the counter yourself, switch off the standard display in the settings and add this line to a theme template:</p>
+    <pre>{$wa-&gt;shop-&gt;viewdPlugin-&gt;views($product)}</pre>
+    <p>For custom markup, create a <b>plugin.viewd.product.html</b> file in your theme. It has access to the number of views, <b>$total_views</b>, and to the product, <b>$product</b>.</p>
+</div>
+
+<h3>Settings</h3>
+<p>There is one setting: where to show the counter on the storefront. Choose the side column, the product menu area, or do not show it at all. Views are counted either way.</p>
+<!-- Upload to the store, put the URL into src and uncomment: screenshots/backend-settings_en.png
+<div class="wi-image-section srnk-shot">
+    <img class="wi-image" src="" width="890" height="312" alt="Plugin settings">
+    <p class="wi-caption">Where the counter appears on the storefront</p>
+</div>
+-->
+<div class="srnk-note">
+    <i class="fas fa-exclamation-triangle"></i>
+    <p>Deleting the plugin also deletes the collected view counts.</p>
+</div>
+</div>
