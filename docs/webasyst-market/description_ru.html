@@ -1,0 +1,162 @@
+<div class="srnk">
+<style>
+.srnk{--srnk-accent:#7da747;--srnk-accent-strong:#466b25;--srnk-accent-soft:rgba(125,167,71,.10);--srnk-accent-line:rgba(125,167,71,.28);--srnk-on-accent:#1c2b0c}
+html[data-theme='dark'] .srnk{--srnk-accent:#a8d46e;--srnk-accent-strong:#c5e49c;--srnk-accent-soft:rgba(168,212,110,.10);--srnk-accent-line:rgba(168,212,110,.28);--srnk-on-accent:#1a260d;--srnk-warn:#f0c454;--srnk-warn-soft:rgba(240,196,84,.10);--srnk-warn-line:rgba(240,196,84,.32)}
+
+.srnk{--srnk-warn:#9a6a00;--srnk-warn-soft:rgba(214,158,0,.10);--srnk-warn-line:rgba(214,158,0,.35);--srnk-text:var(--text-color,#1f2430);--srnk-hint:var(--text-color-hint,#667085);--srnk-bg:var(--background-color-blank,#fff);--srnk-line:var(--border-color-soft,#e4e7ec);color:var(--srnk-text);line-height:1.6;container-type:inline-size}
+.srnk *,.srnk *::before,.srnk *::after{box-sizing:border-box}
+.srnk h3{margin:40px 0 14px;color:var(--srnk-text)}
+.srnk p{margin:0 0 14px}
+
+/* Hero */
+.srnk-hero{background:linear-gradient(160deg,var(--srnk-accent-soft) 0%,transparent 70%),var(--srnk-bg);border:1px solid var(--srnk-accent-line);border-radius:16px;padding:28px;margin-bottom:8px}
+.srnk-lead{font-size:1.2em;font-weight:600;line-height:1.45;margin:0 0 12px}
+.srnk-sub{color:var(--srnk-hint);margin:0 0 22px}
+.srnk-sub b{color:var(--srnk-text)}
+
+/* Плитки ключевых возможностей */
+.srnk-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.srnk-tile{display:flex;gap:12px;align-items:flex-start;background:var(--srnk-bg);border:1px solid var(--srnk-line);border-radius:12px;padding:14px;font-size:.95em;line-height:1.45}
+.srnk-tile b{color:var(--srnk-accent-strong)}
+
+/* Иконка в кружке */
+.srnk-ico{flex:0 0 36px;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--srnk-accent-soft);color:var(--srnk-accent);font-size:15px}
+
+/* Карточки 2×2 */
+.srnk-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.srnk-card{background:var(--srnk-bg);border:1px solid var(--srnk-line);border-radius:14px;padding:20px}
+.srnk-card h4{display:flex;align-items:center;gap:12px;margin:0 0 10px;font-size:1.05em}
+.srnk-card p{margin:0}
+
+/* Карточка-раздел с заголовком h3 */
+.srnk-feature{background:var(--srnk-bg);border:1px solid var(--srnk-line);border-radius:14px;padding:22px;margin-top:16px}
+.srnk-feature h3{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:1.15em}
+.srnk-feature p:last-child,.srnk-feature .srnk-note:last-child{margin-bottom:0}
+
+/* Скриншоты */
+.srnk .srnk-shot{display:block;margin:18px 0 26px}
+.srnk-shot img{display:block;width:100%;height:auto;border:1px solid var(--srnk-line);border-radius:12px}
+.srnk-shot .wi-caption{margin:8px 0 0;font-size:.9em;color:var(--srnk-hint);text-align:center}
+.srnk .srnk-shot.srnk-shot-narrow img{max-width:360px;margin:0 auto}
+
+/* Плашки: предупреждение и совет */
+.srnk-note{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--srnk-warn-line);background:var(--srnk-warn-soft);border-radius:12px;padding:14px 16px;margin:16px 0;font-size:.95em}
+.srnk-note i{color:var(--srnk-warn);margin-top:4px}
+.srnk-note p{margin:0}
+.srnk-tip{border-color:var(--srnk-accent-line);background:var(--srnk-accent-soft)}
+.srnk-tip i{color:var(--srnk-accent)}
+
+/* Пример кода */
+.srnk pre{margin:0 0 14px;padding:14px 16px;border:1px solid var(--srnk-line);border-radius:12px;background:var(--srnk-accent-soft);overflow-x:auto;font-size:.9em;line-height:1.5}
+
+/* Адаптив по ширине описания */
+@container (max-width:520px){.srnk-cards{grid-template-columns:1fr}.srnk-hero,.srnk-feature{padding:18px}.srnk-lead{font-size:1.1em}}
+</style>
+
+<div class="srnk-hero">
+    <p class="srnk-lead">Узнайте, какие товары в магазине смотрят, и покажите это покупателям.</p>
+    <p class="srnk-sub">Плагин считает просмотры страницы каждого товара. Число видно в списке товаров и в карточке товара в бэкенде, а на витрине — если вы этого хотите. <b>Подсчёт начинается сразу после установки.</b></p>
+    <div class="srnk-tiles">
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-table"></i></span>
+            <div><b>Колонка «Просмотры»</b> в списке товаров</div>
+        </div>
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-store"></i></span>
+            <div><b>На витрине:</b> счётчик на странице товара, его можно выключить</div>
+        </div>
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-user-check"></i></span>
+            <div><b>Без своих:</b> просмотры сотрудников не считаются</div>
+        </div>
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-pen"></i></span>
+            <div><b>Правка вручную:</b> задайте любое число в карточке товара</div>
+        </div>
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-paint-brush"></i></span>
+            <div><b>В стиле темы:</b> свой шаблон счётчика и вывод в любом месте</div>
+        </div>
+        <div class="srnk-tile">
+            <span class="srnk-ico"><i class="fas fa-bolt"></i></span>
+            <div><b>Без сторонних сервисов:</b> данные хранятся в вашем магазине</div>
+        </div>
+    </div>
+</div>
+
+<!-- Загрузить в маркет, вставить адрес в src и раскомментировать: screenshots/backend-products-list_ru.png
+<div class="wi-image-section srnk-shot">
+    <img class="wi-image" src="" width="928" height="458" alt="Колонка «Просмотры» в списке товаров">
+    <p class="wi-caption">Просмотры в списке товаров</p>
+</div>
+-->
+
+<h3>Где видно число просмотров</h3>
+<div class="srnk-cards">
+    <div class="srnk-card">
+        <h4><span class="srnk-ico"><i class="fas fa-table"></i></span>В списке товаров</h4>
+        <p>Включите колонку «Просмотры» в настройках таблицы. Она работает в обоих табличных режимах: с товарами и с модификациями.</p>
+    </div>
+    <div class="srnk-card">
+        <h4><span class="srnk-ico"><i class="fas fa-box-open"></i></span>В карточке товара</h4>
+        <p>В бэкенде счётчик стоит под ценами и наличием товара.</p>
+    </div>
+    <div class="srnk-card">
+        <h4><span class="srnk-ico"><i class="fas fa-store"></i></span>На странице товара</h4>
+        <p>Покупатель видит счётчик в боковой колонке или в области меню товара. Место выбирается в настройках.</p>
+    </div>
+    <div class="srnk-card">
+        <h4><span class="srnk-ico"><i class="fas fa-code"></i></span>В любом месте темы</h4>
+        <p>Вставьте в шаблон одну строку, и счётчик появится там, где нужно вам.</p>
+    </div>
+</div>
+<div class="srnk-note">
+    <i class="fas fa-exclamation-triangle"></i>
+    <p>Колонка в списке товаров доступна в Shop-Script 12.8.0 и новее. Сортировать список по ней нельзя.</p>
+</div>
+
+<!-- Загрузить в маркет, вставить адрес в src и раскомментировать: screenshots/frontend-product_ru.png
+<div class="wi-image-section srnk-shot">
+    <img class="wi-image" src="" width="1025" height="640" alt="Счётчик просмотров на странице товара">
+    <p class="wi-caption">Счётчик на странице товара в теме Webasyst 2027</p>
+</div>
+-->
+
+<div class="srnk-feature">
+    <h3><span class="srnk-ico"><i class="fas fa-user-check"></i></span>Что считается просмотром</h3>
+    <p>Просмотр засчитывается, когда страница товара загрузилась в браузере посетителя. Если JavaScript или cookies отключены, просмотр не учитывается.</p>
+    <p>Обновление страницы того же товара счётчик не увеличивает. Просмотры сотрудников, вошедших в бэкенд, тоже не учитываются.</p>
+</div>
+
+<div class="srnk-feature">
+    <h3><span class="srnk-ico"><i class="fas fa-pen"></i></span>Правка счётчика</h3>
+    <p>Перенесли товар и хотите сохранить прежнее число или, наоборот, начать с нуля? Нажмите на счётчик в карточке товара и введите новое значение. Правка доступна в интерфейсе UI 2.0.</p>
+</div>
+
+<!-- Загрузить в маркет, вставить адрес в src и раскомментировать: screenshots/backend-product_ru.png
+<div class="wi-image-section srnk-shot">
+    <img class="wi-image" src="" width="1220" height="692" alt="Правка счётчика просмотров в карточке товара">
+    <p class="wi-caption">Счётчик в карточке товара можно изменить на месте</p>
+</div>
+-->
+
+<div class="srnk-feature">
+    <h3><span class="srnk-ico"><i class="fas fa-paint-brush"></i></span>Счётчик в вашей теме</h3>
+    <p>Чтобы вывести счётчик в своём месте, выключите стандартный вывод в настройках и добавьте в шаблон темы строку:</p>
+    <pre>{$wa-&gt;shop-&gt;viewdPlugin-&gt;views($product)}</pre>
+    <p>Если нужна своя вёрстка, создайте в теме файл <b>plugin.viewd.product.html</b>. В нём доступны число просмотров <b>$total_views</b> и товар <b>$product</b>.</p>
+</div>
+
+<h3>Настройка</h3>
+<p>В настройках один параметр: где показывать счётчик на витрине. Можно выбрать боковую колонку, область меню товара или не показывать его совсем. Подсчёт просмотров от этого не зависит.</p>
+<!-- Загрузить в маркет, вставить адрес в src и раскомментировать: screenshots/backend-settings_ru.png
+<div class="wi-image-section srnk-shot">
+    <img class="wi-image" src="" width="890" height="312" alt="Настройки плагина">
+    <p class="wi-caption">Место счётчика на витрине</p>
+</div>
+-->
+<div class="srnk-note">
+    <i class="fas fa-exclamation-triangle"></i>
+    <p>При удалении плагина накопленные числа просмотров тоже удаляются.</p>
+</div>
+</div>

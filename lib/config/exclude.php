@@ -32,7 +32,7 @@ return array(
     'dist/*',
     'build',
     'build/*',
-    'src/*',
+    'docs',
     '.git',
     'composer.json',
     'composer.lock',
