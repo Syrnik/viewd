@@ -52,7 +52,7 @@ class shopViewdPluginFrontendPingController extends waJsonController
         if ($id !== $last_viewed) {
             $this->getStorage()->set("shop/viewd_plugin/$type", $id);
         } else {
-            $this->setError(_wp('Дублирующийся просмотр'));
+            $this->setError(_wp('Duplicate view'));
             return;
         }
 
@@ -65,7 +65,7 @@ class shopViewdPluginFrontendPingController extends waJsonController
                     break;
             }
         } catch (waException $e) {
-            waLog::log(_wp('Ошибка обновления количества просмотров плагином viewd у ' . $type . ' с ID=') . $id);
+            waLog::log('viewd plugin: failed to update the view counter, ' . $type . ' ID=' . $id);
         }
     }
 }

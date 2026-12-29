@@ -1,10 +1,11 @@
 <?php
 return array(
-    'name'     => 'Количество просмотров',
-    'img'      => 'img/viewd.png',
-    'version'  => '2.0.3',
-    'vendor'   => '670917',
-    'handlers' =>
+    'name'        => /*_wp*/('Product views counter'),
+    'description' => /*_wp*/('See what shoppers view, in admin and storefront'),
+    'img'         => 'img/viewd.png',
+    'version'     => '2.0.3',
+    'vendor'      => '670917',
+    'handlers'    =>
         array(
             'backend_product'                 => 'hookBackendProduct',
             'backend_prod'                    => 'hookBackendProd',
@@ -14,5 +15,5 @@ return array(
             'frontend_head'                   => 'hookFrontendHeadProduct',
             'frontend_product'                => 'hookFrontendProduct'
         ),
-    'frontend' => true,
+    'frontend'    => true,
 );

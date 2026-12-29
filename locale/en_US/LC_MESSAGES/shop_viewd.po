@@ -16,28 +16,44 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPath-1: .\n"
 
-msgid "просмотр"
-msgid_plural "просмотров"
-msgstr[0] "view"
-msgstr[1] "views"
-
-msgid "Дублирующийся просмотр"
+msgid "Duplicate view"
 msgstr "Duplicate view"
 
-msgid "Всего просмотров этой страницы:"
+msgid "Total views of this page:"
 msgstr "Total views of this page:"
 
-msgid "Просмотры за всё время"
+msgid "Total views"
 msgstr "Total views"
 
-msgid "Стандартное отображение на карточке товара"
-msgstr "Standard display on the product profile"
+msgid "Display on the product card"
+msgstr "Display on the product card"
 
-msgid "Использовать хук frontend_product.aux (штатно отображается в боковой колонке) для показа количества просмотров карточки товара. Отключите, если хотите самостоятельно отредактировать шаблон карточки товара и показывать счётчик где-то в другом месте"
-msgstr "Use the frontend_product.aux hook (normally displayed in the side column) to display the number of product card views. Disable it if you want to edit the product card template yourself and display the tag somewhere else"
+msgid "Select the location where the pageview counter will be displayed at the standard points of the template. Select \"Switch off\" to use the helper for manual placement in the template."
+msgstr "Select the location where the pageview counter will be displayed at the standard points of the template. Select \"Switch off\" to use the helper for manual placement in the template."
 
-msgid "Использовать хук frontend_product.block_aux (штатно отображается в боковой колонке) для показа количества просмотров карточки товара. Отключите, если хотите самостоятельно отредактировать шаблон карточки товара и показывать счётчик где-то в другом месте"
-msgstr "Use the frontend_product.block_aux hook (normally displayed in the side column) to show the number of product card views. Disable it if you want to edit the product card template yourself and display the tag somewhere else"
+msgid "Side column (frontend_product.block_aux)"
+msgstr "Side column (frontend_product.block_aux)"
+
+msgid "Product menu area (frontend_product.menu)"
+msgstr "Product menu area (frontend_product.menu)"
+
+msgid "Switch off"
+msgstr "Switch off"
+
+msgid "Product page views counter"
+msgstr "Product views counter"
+
+msgid "Product views:"
+msgstr "Product views:"
+
+msgid "Product views counter"
+msgstr "Product views counter"
+
+msgid "Views"
+msgstr "Views"
+
+msgid "See what shoppers view, in admin and storefront"
+msgstr "See what shoppers view, in admin and storefront"
 
 msgid "Invalid parameters"
 msgstr "Invalid parameters"
@@ -45,29 +61,12 @@ msgstr "Invalid parameters"
 msgid "Product not found"
 msgstr "Product not found"
 
-msgid "Отображение на карточке товара"
-msgstr "Display on the product card"
+# Used by older versions of plugin.viewd.product.html that may be copied to design themes
+msgid "просмотр"
+msgid_plural "просмотров"
+msgstr[0] "view"
+msgstr[1] "views"
 
-msgid "Выберите место, где счётчик просмотров будет показываться в стандартных точках шаблона. Выберите «Выключить», чтобы использовать хелпер для ручного размещения в шаблоне."
-msgstr "Select the location where the pageview counter will be displayed at the standard points of the template. Select \"Switch Off\" to use the helper for manual placement in the template."
-
-msgid "Боковая колонка (frontend_product.block_aux)"
-msgstr "Side column (frontend_product.block_aux)"
-
-msgid "Область меню продукта (frontend_product.menu)"
-msgstr "Product menu area (frontend_product.menu)"
-
-msgid "Выключить"
-msgstr "Switch off"
-
-msgid "Количество просмотров карточки товара"
-msgstr "Product views counter"
-
-msgid "Просмотров карточки товара:"
-msgstr "Product views:"
-
-msgid "Количество просмотров"
-msgstr "Product views counter"
-
-msgid "Просмотры"
-msgstr "Views"
+# Used by older versions of plugin.viewd.product.html that may be copied to design themes
+msgid "Всего просмотров этой страницы:"
+msgstr "Total views of this page:"

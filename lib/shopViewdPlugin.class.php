@@ -92,7 +92,7 @@ JS;
             return null;
         }
 
-        $localized_views_total = _wp('Просмотры за всё время');
+        $localized_views_total = _wp('Total views');
         $total_views = (int)ifset($product, 'total_views', 0);
 
         $js = <<<JS
@@ -141,8 +141,8 @@ JS;
                 $view->assign([
                     'product_id' => (int)$product->id,
                     'views'      => (int)$product->total_views,
-                    'header'     => _wp('Количество просмотров карточки товара'),
-                    'label'      => _wp('Просмотров карточки товара:'),
+                    'header'     => _wp('Product page views counter'),
+                    'label'      => _wp('Product views:'),
                 ]);
                 $template = $this->path . '/templates/hooks/backend_prod_content.html';
                 return ['bottom' => $view->fetch($template)];
@@ -163,7 +163,7 @@ JS;
     {
         return [
             self::LIST_COLUMN_ID => [
-                'name'         => _wp('Просмотры'),
+                'name'         => _wp('Views'),
                 'type'         => 'int',
                 'editable'     => false,
                 'render_scope' => 'product',

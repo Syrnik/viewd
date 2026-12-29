@@ -3,12 +3,12 @@ return [
     'frontend_product' => [
         'control_type' => waHtmlControl::RADIOGROUP,
         'value'        => 'block_aux',
-        'title'        => /*_wp*/('Отображение на карточке товара'),
-        'description'  => /*_wp*/('Выберите место, где счётчик просмотров будет показываться в стандартных точках шаблона. Выберите «Выключить», чтобы использовать хелпер для ручного размещения в шаблоне.'),
+        'title'        => /*_wp*/('Display on the product card'),
+        'description'  => /*_wp*/('Select the location where the pageview counter will be displayed at the standard points of the template. Select "Switch off" to use the helper for manual placement in the template.'),
         'options'      => [
-            ['value' => 'block_aux', 'title' => /*_wp*/('Боковая колонка (frontend_product.block_aux)')],
-            ['value' => 'menu',      'title' => /*_wp*/('Область меню продукта (frontend_product.menu)')],
-            ['value' => '0',         'title' => /*_wp*/('Выключить')],
+            ['value' => 'block_aux', 'title' => /*_wp*/('Side column (frontend_product.block_aux)')],
+            ['value' => 'menu',      'title' => /*_wp*/('Product menu area (frontend_product.menu)')],
+            ['value' => '0',         'title' => /*_wp*/('Switch off')],
         ],
     ]
 ];

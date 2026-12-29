@@ -10,6 +10,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Optional read-only "Views" column in the backend products table (Shop-Script 12.8.0 or later)
+- Plugin description in the backend plugin list
+
+### Changed
+
+- Source strings are now in English, with Russian provided as a translation; locales without a translation fall back to English
+
+### Fixed
+
+- Missing Russian translations of the view counter editor error messages
 
 ## [2.0.3] - 2026-10-28
 
