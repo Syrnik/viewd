@@ -6,11 +6,13 @@ return array(
     'vendor'   => '670917',
     'handlers' =>
         array(
-            'backend_product'      => 'hookBackendProduct',
-            'backend_prod'         => 'hookBackendProd',
-            'backend_prod_content' => 'hookBackendProdContent',
-            'frontend_head'        => 'hookFrontendHeadProduct',
-            'frontend_product'     => 'hookFrontendProduct'
+            'backend_product'                 => 'hookBackendProduct',
+            'backend_prod'                    => 'hookBackendProd',
+            'backend_prod_content'            => 'hookBackendProdContent',
+            'backend_prod_list_table'         => 'hookBackendProdListTable',
+            'backend_prod_list_table_columns' => 'hookBackendProdListTableColumns',
+            'frontend_head'                   => 'hookFrontendHeadProduct',
+            'frontend_product'                => 'hookFrontendProduct'
         ),
     'frontend' => true,
 );

@@ -69,3 +69,6 @@ msgstr ""
 
 msgid "Количество просмотров"
 msgstr ""
+
+msgid "Просмотры"
+msgstr ""

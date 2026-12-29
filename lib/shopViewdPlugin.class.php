@@ -10,6 +10,9 @@
  */
 class shopViewdPlugin extends shopPlugin
 {
+    /** Id of the custom column in the backend products table */
+    private const LIST_COLUMN_ID = 'viewd_views';
+
     /**
      * Handler for frontend_head hook
      *
@@ -149,5 +152,48 @@ JS;
         }
 
         return [];
+    }
+
+    /**
+     * Handler for backend_prod_list_table_columns hook (Shop-Script 12.8.0+)
+     *
+     * @return array[]
+     */
+    public function hookBackendProdListTableColumns(): array
+    {
+        return [
+            self::LIST_COLUMN_ID => [
+                'name'         => _wp('Просмотры'),
+                'type'         => 'int',
+                'editable'     => false,
+                'render_scope' => 'product',
+                'nowrap'       => true,
+            ],
+        ];
+    }
+
+    /**
+     * Handler for backend_prod_list_table hook (Shop-Script 12.8.0+)
+     *
+     * total_views is a shop_product field, so it is already loaded with the products.
+     *
+     * @param array $params
+     * @return void
+     */
+    public function hookBackendProdListTable(&$params): void
+    {
+        if (empty($params['products']) || !isset($params['columns'][self::LIST_COLUMN_ID])) {
+            return;
+        }
+
+        foreach ($params['products'] as &$product) {
+            $product['columns'][self::LIST_COLUMN_ID] = [
+                'id'          => self::LIST_COLUMN_ID,
+                'render_type' => 'text',
+                'value'       => (int)ifset($product, 'total_views', 0),
+                'editable'    => false,
+            ];
+        }
+        unset($product);
     }
 }

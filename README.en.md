@@ -14,6 +14,7 @@ A view is recorded via an AJAX request sent from the product page after it finis
 
 - View counter in the Shop-Script backend — on the product editor page, "Prices, Availability, Publication" tab
 - Inline editing of the view counter by an admin directly in the backend (UI 2.0 only)
+- "Views" column in the table modes of the product list, enabled in the table column settings (Shop-Script 12.8.0 or later)
 - Optional frontend display of the counter in the product page sidebar
 - Template override support from within a storefront theme
 

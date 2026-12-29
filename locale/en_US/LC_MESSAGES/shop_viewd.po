@@ -68,3 +68,6 @@ msgstr "Product views:"
 
 msgid "Количество просмотров"
 msgstr "Product views counter"
+
+msgid "Просмотры"
+msgstr "Views"
